@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>타자 파쿠르</title>
+<link rel="stylesheet" href="css/style.css?v=18">
+</head>
+<body>
+<canvas id="view" aria-label="타자 파쿠르 게임 화면"></canvas>
+
+
+<button id="home" type="button" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>처음으로</button>
+<div id="progress" aria-hidden="true"><div id="rail"><i id="done"></i></div></div>
+
+<div id="tools">
+  <div id="timer">
+    <span class="name">무너지는 시간</span>
+    <button id="less" type="button" tabindex="-1" aria-label="시간 줄이기"><b>▼</b></button>
+    <output id="secs">8초</output>
+    <button id="more" type="button" tabindex="-1" aria-label="시간 늘리기"><b>▲</b></button>
+  </div>
+  <button id="sound" type="button" tabindex="-1">소리 켜짐</button>
+</div>
+
+<p id="guide">벽돌에 적힌 낱말을 치면 돌이 되어 건너갈 수 있어요</p>
+
+<section id="pause" hidden><h2>잠깐 멈춤</h2><p>아무 글쇠나 누르면 이어서 해요</p><p>Esc를 누르면 지도로 가요</p></section>
+
+<section id="result" hidden>
+  <h2>꼭대기 도착!</h2>
+  <dl>
+    <div><dt>걸린 시간</dt><dd id="rTime"></dd></div>
+    <div><dt>정확하게 친 글쇠</dt><dd id="rAcc"></dd></div>
+    <div><dt>아슬아슬 점프</dt><dd id="rClose"></dd></div>
+    <div><dt id="starName">켠 별</dt><dd id="rStar"></dd></div>
+    <div><dt>떨어진 횟수</dt><dd id="rFall"></dd></div>
+  </dl>
+  <button id="again" type="button">엔터를 누르면 지도로 가요</button>
+</section>
+
+<script src="js/hangul.js?v=18"></script>
+<script src="js/words.js?v=18"></script>
+<script src="js/sound.js?v=18"></script>
+<script src="js/draw.js?v=18"></script>
+<script src="js/map.js?v=18"></script>
+<script src="js/game.js?v=18"></script>
+</body>
+</html>
